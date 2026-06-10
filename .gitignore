@@ -1,0 +1,13 @@
+.idea/
+.gradle/
+build/
+gradle/
+build.gradle
+course-info.yaml
+course-remote-info.yaml
+gradle.properties
+gradlew
+gradlew.bat
+local.properties
+README.md
+settings.gradle
